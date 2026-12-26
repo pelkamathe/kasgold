@@ -1,0 +1,135 @@
+
+.catalog-page {
+  background: var(--color-white);
+  min-height: 100vh;
+}
+
+.catalog-container {
+  width: min(100% - 80px, 1280px);
+  margin: 0 auto;
+}
+
+/* PAGE INTRO */
+
+.catalog-hero {
+  padding: 65px 0 70px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.catalog-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 45px;
+
+  color: var(--color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: color 0.3s ease;
+}
+
+.catalog-back:hover {
+  color: var(--color-primary);
+}
+
+.catalog-hero .section-eyebrow {
+  justify-content: flex-start;
+}
+
+.catalog-hero h1 {
+  font-size: clamp(48px, 7vw, 82px);
+  font-weight: 800;
+  letter-spacing: -4px;
+  line-height: 1.05;
+  color: var(--color-black);
+}
+
+.catalog-hero h1 span {
+  color: var(--color-primary);
+}
+
+.catalog-hero p {
+  max-width: 550px;
+  margin-top: 20px;
+
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--color-text-secondary);
+}
+
+/* GALLERY */
+
+.catalog-gallery {
+  padding: 75px 0 110px;
+}
+
+.catalog-gallery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.catalog-gallery-heading h2 {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--color-black);
+}
+
+.catalog-gallery-heading span {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+/* GRID */
+
+.catalog-gallery .motorcycles-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .catalog-container {
+    width: calc(100% - 48px);
+  }
+
+  .catalog-gallery .motorcycles-grid {
+    gap: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .catalog-container {
+    width: calc(100% - 36px);
+  }
+
+  .catalog-hero {
+    padding: 40px 0 50px;
+  }
+
+  .-back {
+    margin-bottom: 35px;
+  }
+
+  .catalog-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .catalog-gallery {
+    padding: 55px 0 75px;
+  }
+
+  .catalog-gallery .motorcycles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-gallery-heading h2 {
+    font-size: 21px;
+  }
+}

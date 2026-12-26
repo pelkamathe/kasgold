@@ -1,0 +1,370 @@
+
+/* =====================================
+   MOTORCYCLES SECTION
+===================================== */
+
+.motorcycles-section {
+  width: 100%;
+  padding: 110px 40px;
+  background: var(--color-white);
+}
+
+.motorcycles-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.motorcycles-heading {
+  max-width: 700px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.section-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--color-primary);
+
+  margin-bottom: 22px;
+}
+
+.eyebrow-line {
+  width: 25px;
+  height: 1px;
+  background: var(--color-primary);
+}
+
+.motorcycles-heading h2 {
+  font-size: clamp(35px, 4.5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -2.5px;
+  line-height: 1.1;
+  color: var(--color-black);
+}
+
+.motorcycles-heading h2 span {
+  color: var(--color-primary);
+}
+
+.motorcycles-heading p {
+  max-width: 510px;
+  margin: 20px auto 0;
+
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--color-text-secondary);
+}
+
+/* =====================================
+   MOTORCYCLE GRID
+===================================== */
+
+.motorcycles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* =====================================
+   MOTORCYCLE CARD
+===================================== */
+
+.motorcycle-card {
+  min-width: 0;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.motorcycle-card:hover {
+  border-color: var(--card-accent);
+}
+
+/* =====================================
+   MOTORCYCLE IMAGE
+===================================== */
+
+.motorcycle-image {
+  position: relative;
+  height: 340px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 35px;
+  overflow: hidden;
+
+  background: #F5F5F3;
+}
+
+.motorcycle-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+.motorcycle-category {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  z-index: 2;
+
+  padding: 8px 12px;
+
+  background: white;
+  color: var(--card-accent);
+
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.motorcycle-number {
+  position: absolute;
+  bottom: 12px;
+  right: 20px;
+
+  font-size: 65px;
+  font-weight: 800;
+  line-height: 1;
+
+  color: rgba(23, 25, 28, 0.045);
+  pointer-events: none;
+}
+
+/* =====================================
+   MOTORCYCLE INFORMATION
+===================================== */
+
+.motorcycle-info {
+  padding: 28px 30px 25px;
+}
+
+.motorcycle-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.motorcycle-title h3 {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  color: var(--color-black);
+}
+
+.motorcycle-title > div > span {
+  display: block;
+  margin-top: 4px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: var(--card-accent);
+}
+
+.motorcycle-accent {
+  width: 35px;
+  height: 3px;
+  background: var(--card-accent);
+}
+
+.motorcycle-info p {
+  margin-top: 18px;
+  max-width: 420px;
+
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+/* =====================================
+   DISCOVER LINK
+===================================== */
+
+.motorcycle-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 25px;
+  padding-top: 18px;
+
+  border-top: 1px solid var(--color-border);
+
+  color: var(--color-black);
+  font-size: 11px;
+  font-weight: 800;
+
+  transition: color 0.3s ease;
+}
+
+.motorcycle-link > span {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+  place-items: center;
+
+  background: #F5F5F3;
+  color: var(--color-black);
+
+  transition: all 0.3s ease;
+}
+
+.motorcycle-link:hover {
+  color: var(--card-accent);
+}
+
+.motorcycle-link:hover > span {
+  background: var(--card-accent);
+  color: white;
+}
+
+/* =====================================
+   BOTTOM CTA
+===================================== */
+
+.motorcycles-footer {
+  margin-top: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 25px;
+  border-top: 1px solid var(--color-border);
+}
+
+.motorcycles-footer p {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.motorcycles-footer a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  color: var(--color-black);
+  transition: color 0.3s ease;
+}
+
+.motorcycles-footer a:hover {
+  color: var(--color-primary);
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+  .motorcycles-section {
+    padding: 85px 25px;
+  }
+
+  .motorcycles-grid {
+    gap: 20px;
+  }
+
+  .motorcycle-image {
+    height: 280px;
+    padding: 25px;
+  }
+
+  .motorcycle-info {
+    padding: 23px 20px;
+  }
+
+  .motorcycle-title h3 {
+    font-size: 21px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+  .motorcycles-section {
+    padding: 75px 20px;
+  }
+
+  .motorcycles-heading {
+    margin-bottom: 40px;
+  }
+
+  .motorcycles-heading h2 {
+    font-size: clamp(32px, 8vw, 43px);
+    letter-spacing: -1.5px;
+  }
+
+  .motorcycles-heading p {
+    font-size: 13px;
+  }
+
+  .motorcycles-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .motorcycle-image {
+    height: 300px;
+  }
+
+  .motorcycle-info {
+    padding: 23px;
+  }
+
+  .motorcycles-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+}
+
+/*SMALL MOBILE*/
+
+@media (max-width: 380px) {
+
+  .motorcycles-section {
+    padding: 60px 15px;
+  }
+
+  .motorcycle-image {
+    height: 240px;
+    padding: 20px;
+  }
+
+  .motorcycle-info {
+    padding: 20px 17px;
+  }
+
+  .motorcycle-title h3 {
+    font-size: 20px;
+  }
+}
