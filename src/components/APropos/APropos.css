@@ -32,13 +32,6 @@
   letter-spacing: 2px;
 }
 
-.about-eyebrow::before {
-  content: "";
-  width: 27px;
-  height: 1px;
-  background: #d62828;
-}
-
 .about-header h2 {
   margin: 0;
   color: #171717;
@@ -75,8 +68,10 @@
   position: relative;
   height: 570px;
   min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
-  background: #f1f1f1;
 }
 
 .about-image img {
@@ -86,6 +81,38 @@
   object-fit: cover;
   object-position: center;
   transition: transform 0.8s ease;
+}
+/* LOGO KAS GOLD */
+
+.about-image {
+  position: relative;
+  height: 570px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.about-logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px;
+}
+
+.about-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 420px;
+  max-height: 420px;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+.about-image:hover .about-logo {
+  transform: scale(1.04);
 }
 
 .about-image:hover img {
@@ -245,9 +272,9 @@
   transform: translate(3px, -3px);
 }
 
-/* =====================================
+/*     
    TABLETTE
-===================================== */
+     */
 
 @media (max-width: 900px) {
   .about-section {
@@ -272,9 +299,9 @@
   }
 }
 
-/* =====================================
+/*     
    MOBILE
-===================================== */
+     */
 
 @media (max-width: 650px) {
   .about-section {
@@ -303,6 +330,16 @@
     height: 420px;
     min-height: 0;
   }
+  @media (max-width: 650px) {
+  .about-image {
+    height: 380px;
+    min-height: 0;
+  }
+
+  .about-logo-wrapper {
+    padding: 35px;
+  }
+}
 
   .about-content {
     max-width: 100%;

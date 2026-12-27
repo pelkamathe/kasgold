@@ -83,7 +83,7 @@ export default function PourquoiNousChoisir() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <img
-              src="/images/motos/image1.png"
+              src="/images/motos/image1.webp"
               alt="Moto KAS GOLD KX 600"
             />
 

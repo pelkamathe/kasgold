@@ -16,7 +16,7 @@ const motorcycles = [
     model: "KX 600",
     description:
       "Découvrez une moto conçue pour vous accompagner sur différents terrains.",
-    image: "/images/motos/image1.png",
+    image: "/images/motos/image1.webp",
     accent: "#D62828",
     link: "#contact",
   },
@@ -27,7 +27,7 @@ const motorcycles = [
     model: "KC 150",
     description:
       "Un design moderne et une silhouette affirmée pour vos déplacements.",
-    image: "/images/motos/image5.png",
+    image: "/images/motos/image4.webp",
     accent: "#1769D2",
     link: "#contact",
   },
@@ -63,12 +63,6 @@ export default function Hero() {
 
         {/* HERO CONTENT */}
         <div className="hero-content" key={currentMoto.id}>
-
-          <span className="hero-category">
-            <span className="category-line"></span>
-            {currentMoto.category}
-          </span>
-
           <h1>
             {currentMoto.name}
             <span>{currentMoto.model}</span>

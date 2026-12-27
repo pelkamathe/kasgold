@@ -1,4 +1,3 @@
-
 import { motion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -17,7 +16,6 @@ export default function APropos() {
   return (
     <section className="about-section" id="a-propos">
       <div className="about-container">
-
         {/* En-tête éditorial */}
         <motion.div
           className="about-header"
@@ -26,9 +24,7 @@ export default function APropos() {
           whileInView="visible"
           viewport={{ once: true, amount: 0.3 }}
         >
-          <span className="about-eyebrow">
-            À PROPOS DE KAS GOLD
-          </span>
+          <span className="about-eyebrow">À PROPOS DE KAS GOLD</span>
 
           <h2>
             L'univers de la moto,
@@ -36,14 +32,13 @@ export default function APropos() {
           </h2>
 
           <p>
-            Découvrez KAS GOLD, une enseigne spécialisée dans
-            la vente de motos et de pièces de rechange.
+            Découvrez KAS GOLD, une enseigne spécialisée dans la vente de motos
+            et de pièces de rechange.
           </p>
         </motion.div>
 
         {/* Présentation principale */}
         <div className="about-main">
-
           {/* Photographie */}
           <motion.div
             className="about-image"
@@ -52,14 +47,12 @@ export default function APropos() {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <img
-              src="/images/motos/image9.png"
-              alt="Une moto de la gamme KAS GOLD"
-            />
-
-            <div className="about-image-caption">
-              <span>KAS GOLD</span>
-              <span>THE BEST QUALITY</span>
+            <div className="about-logo-wrapper">
+              <img
+                src="/logo-kas-gold.png"
+                alt="Logo officiel de KAS GOLD"
+                className="about-logo"
+              />
             </div>
           </motion.div>
 
@@ -80,16 +73,15 @@ export default function APropos() {
             </h3>
 
             <p>
-              KAS GOLD est une enseigne spécialisée dans la
-              commercialisation de motos et de pièces de
-              rechange. Elle propose différents modèles
+              KAS GOLD est une enseigne spécialisée dans la commercialisation de
+              motos et de pièces de rechange. Elle propose différents modèles
               destinés aux besoins de mobilité de sa clientèle.
             </p>
 
             <p>
-              À travers son univers et sa gamme de motos,
-              KAS GOLD souhaite faire découvrir des solutions
-              adaptées aux différents usages du quotidien.
+              À travers son univers et sa gamme de motos, KAS GOLD souhaite
+              faire découvrir des solutions adaptées aux différents usages du
+              quotidien.
             </p>
 
             <Link to="/nos-motos" className="about-link">
@@ -117,8 +109,8 @@ export default function APropos() {
             <div>
               <h4>Vente de motos</h4>
               <p>
-                Découvrez une gamme de motos KAS GOLD
-                conçues pour différents usages.
+                Découvrez une gamme de motos KAS GOLD conçues pour différents
+                usages.
               </p>
             </div>
             <ArrowUpRight size={20} />
@@ -129,14 +121,13 @@ export default function APropos() {
             <div>
               <h4>Pièces de rechange</h4>
               <p>
-                Retrouvez également des pièces de rechange
-                pour l'univers de la moto.
+                Retrouvez également des pièces de rechange pour l'univers de la
+                moto.
               </p>
             </div>
             <ArrowUpRight size={20} />
           </div>
         </motion.div>
-
       </div>
     </section>
   );

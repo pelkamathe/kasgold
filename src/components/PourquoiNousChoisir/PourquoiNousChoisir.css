@@ -33,13 +33,6 @@
   letter-spacing: 2px;
 }
 
-.why-eyebrow::before {
-  content: "";
-  width: 28px;
-  height: 2px;
-  background: #d62828;
-}
-
 .why-heading h2 {
   max-width: 720px;
   margin: 0;
@@ -246,9 +239,9 @@
   color: #d62828;
 }
 
-/* =================================
+/*    
    RESPONSIVE
-================================= */
+    */
 
 @media (max-width: 900px) {
   .why-section {

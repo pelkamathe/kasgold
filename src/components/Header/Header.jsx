@@ -1,12 +1,13 @@
-
 import { useState } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import "../Hero/HeaderHero.css";
+import { href, Link } from "react-router-dom";
 
 const navLinks = [
   { label: "Accueil", href: "/" },
   { label: "À propos", href: "#apropos" },
-  { label: "Galerie", href: "/nos-motos" },
+  { label: "Nos motos", href: "/nos-motos" },
+  { label: "Gallerie", href : "/gallerie"},
   { label: "Contact", href: "#contact" },
 ];
 
@@ -18,32 +19,26 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-container">
-
         {/* LOGO */}
-        <a href="#accueil" className="brand-logo" onClick={closeMenu}>
-          <span className="brand-icon">M</span>
+        <Link to="/" className="brand-logo" onClick={closeMenu}>
           <span className="brand-name">
-            KAS<span>GOLD</span>
+            <img
+              src="/logo-kas-gold.png"
+              className="brand-logo-image"
+              alt="Logo de l'entreprise KAS-GOLD"
+            />
           </span>
-        </a>
+        </Link>
 
         {/* NAVIGATION */}
         <nav className={`main-nav ${menuOpen ? "nav-open" : ""}`}>
           {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              onClick={closeMenu}
-            >
+            <Link key={link.label} to={link.href} onClick={closeMenu}>
               {link.label}
-            </a>
+            </Link>
           ))}
 
-          <a
-            href="#contact"
-            className="mobile-contact"
-            onClick={closeMenu}
-          >
+          <a href="#contact" className="mobile-contact" onClick={closeMenu}>
             Nous contacter
             <ArrowUpRight size={16} />
           </a>
@@ -64,7 +59,6 @@ export default function Header() {
         >
           {menuOpen ? <X size={25} /> : <Menu size={25} />}
         </button>
-
       </div>
     </header>
   );

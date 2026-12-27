@@ -36,10 +36,7 @@ export default function MotorcycleCard({ moto }) {
         <div className="motorcycle-title">
           <div>
             <h3>{moto.name}</h3>
-            <span>{moto.model}</span>
           </div>
-
-          <span className="motorcycle-accent"></span>
         </div>
 
         <p>{moto.description}</p>

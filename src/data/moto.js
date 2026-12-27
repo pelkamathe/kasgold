@@ -7,7 +7,7 @@ export const motos = [
     category: "Tout-terrain",
     description:
       "Une moto au caractère affirmé, conçue pour explorer différents terrains.",
-    image: "/images/motos/image1.png",
+    image: "/images/motos/image1.webp",
     accent: "#D62828",
   },
   {
@@ -17,7 +17,7 @@ export const motos = [
     category: "Moto urbaine",
     description:
       "Un design moderne et une silhouette élégante pour vos déplacements.",
-    image: "/images/motos/image5.png",
+    image: "/images/motos/image4.webp",
     accent: "#1769D2",
   },
   {
@@ -27,7 +27,7 @@ export const motos = [
     category: "Moto urbaine",
     description:
       "Un design moderne et une silhouette élégante pour vos déplacements.",
-    image: "/images/motos/image4.png",
+    image: "/images/motos/image3.webp",
     accent: "#EAC401",
   },
   {
@@ -37,7 +37,7 @@ export const motos = [
     category: "Moto urbaine",
     description:
       "Un design moderne et une silhouette élégante pour vos déplacements.",
-    image: "/images/motos/image3.png",
+    image: "/images/motos/image2.webp",
     accent: "#1769D2",
   },
 

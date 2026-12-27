@@ -1,7 +1,5 @@
-
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
-
 import { Link } from "react-router-dom";
 import { motos } from "../../data/moto";
 import MotorcycleCard from "../MotorcycleCard/MotorcycleCard";
@@ -32,12 +30,6 @@ export default function NosMotos() {
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
         >
-          <div className="section-eyebrow">
-            <span className="eyebrow-line"></span>
-            NOTRE COLLECTION
-            <span className="eyebrow-line"></span>
-          </div>
-
           <h2>
             Trouvez votre prochaine
             <span> moto.</span>

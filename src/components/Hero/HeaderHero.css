@@ -1,7 +1,7 @@
 
-/* =========================================
+/*    ==
    HEADER
-========================================= */
+   == */
 
 .site-header {
   width: 100%;
@@ -30,17 +30,8 @@
   gap: 10px;
   flex-shrink: 0;
 }
-
-.brand-icon {
-  width: 38px;
-  height: 38px;
-  background: var(--color-black);
-  color: var(--color-white);
-  display: grid;
-  place-items: center;
-  font-size: 21px;
-  font-weight: 800;
-  border-radius: 50%;
+.brand-logo-image{
+  width: 120px;
 }
 
 .brand-name {
@@ -124,9 +115,7 @@
 }
 
 
-/* =========================================
-   HERO SECTION
-========================================= */
+/* HERO SECTION */
 
 .hero-section {
   background: var(--color-white);
@@ -135,25 +124,21 @@
 
 .hero-container {
   --hero-accent: var(--color-primary);
-
   max-width: 1440px;
   min-height: 620px;
   margin: 0 auto;
   position: relative;
-
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
   align-items: center;
-
   padding: 70px 8%;
-  border: 1px solid var(--color-border);
   overflow: hidden;
   background: var(--color-white);
 }
 
-/* =========================================
+/*    ==
    HERO CONTENT
-========================================= */
+   == */
 
 .hero-content {
   position: relative;
@@ -161,20 +146,6 @@
   animation: heroFade 0.6s ease both;
 }
 
-.hero-category {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-
-  color: var(--hero-accent);
-
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 28px;
-
-  transition: color 0.4s ease;
-}
 
 .category-line {
   width: 30px;
@@ -211,9 +182,9 @@
   line-height: 1.9;
 }
 
-/* =========================================
+/*    ==
    HERO BUTTON
-========================================= */
+   == */
 
 .hero-actions {
   margin-top: 38px;
@@ -259,9 +230,9 @@
   background: rgba(0, 0, 0, 0.2);
 }
 
-/* =========================================
+/*    ==
    MODEL COUNTER
-========================================= */
+   == */
 
 .hero-model-counter {
   display: flex;
@@ -292,9 +263,9 @@
   color: var(--color-text-secondary);
 }
 
-/* =========================================
+/*    ==
    MOTORCYCLE IMAGE
-========================================= */
+   == */
 
 .hero-visual {
   position: relative;
@@ -347,9 +318,9 @@
   pointer-events: none;
 }
 
-/* =========================================
+/*    ==
    SLIDER CONTROLS
-========================================= */
+   == */
 
 .hero-slider-controls {
   position: absolute;
@@ -408,9 +379,9 @@
   background: var(--hero-accent);
 }
 
-/* =========================================
+/*    ==
    SCROLL INDICATOR
-========================================= */
+   == */
 
 .hero-scroll {
   position: absolute;
@@ -427,9 +398,9 @@
 }
 
 
-/* =========================================
+/*    ==
    ANIMATIONS
-========================================= */
+   == */
 
 @keyframes heroFade {
   from {
@@ -444,9 +415,9 @@
 }
 
 
-/* =========================================
+/*    ==
    TABLET
-========================================= */
+   == */
 
 @media (max-width: 1024px) {
 
@@ -488,9 +459,9 @@
 }
 
 
-/* =========================================
+/*    ==
    MOBILE
-========================================= */
+   == */
 
 @media (max-width: 768px) {
 
@@ -584,11 +555,6 @@
     width: 100%;
   }
 
-  .hero-category {
-    margin-bottom: 20px;
-    font-size: 10px;
-  }
-
   .hero-content h1 {
     font-size: clamp(43px, 10vw, 65px);
     letter-spacing: -3px;
@@ -640,9 +606,9 @@
 }
 
 
-/* =========================================
+/*    ==
    SMALL MOBILE
-========================================= */
+   == */
 
 @media (max-width: 380px) {
 
@@ -673,9 +639,9 @@
 }
 
 
-/* =========================================
+/*    ==
    ACCESSIBILITY
-========================================= */
+   == */
 
 @media (prefers-reduced-motion: reduce) {
   .hero-content,

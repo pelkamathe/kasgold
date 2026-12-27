@@ -1,7 +1,7 @@
 
-/* =====================================
+/*     
    MOTORCYCLES SECTION
-===================================== */
+     */
 
 .motorcycles-section {
   width: 100%;
@@ -15,9 +15,9 @@
   margin: 0 auto;
 }
 
-/* =====================================
+/*     
    SECTION HEADING
-===================================== */
+     */
 
 .motorcycles-heading {
   max-width: 700px;
@@ -37,12 +37,6 @@
   color: var(--color-primary);
 
   margin-bottom: 22px;
-}
-
-.eyebrow-line {
-  width: 25px;
-  height: 1px;
-  background: var(--color-primary);
 }
 
 .motorcycles-heading h2 {
@@ -66,9 +60,9 @@
   color: var(--color-text-secondary);
 }
 
-/* =====================================
+/*     
    MOTORCYCLE GRID
-===================================== */
+     */
 
 .motorcycles-grid {
   display: grid;
@@ -76,9 +70,9 @@
   gap: 30px;
 }
 
-/* =====================================
+/*     
    MOTORCYCLE CARD
-===================================== */
+     */
 
 .motorcycle-card {
   min-width: 0;
@@ -92,9 +86,9 @@
   border-color: var(--card-accent);
 }
 
-/* =====================================
+/*     
    MOTORCYCLE IMAGE
-===================================== */
+     */
 
 .motorcycle-image {
   position: relative;
@@ -150,9 +144,9 @@
   pointer-events: none;
 }
 
-/* =====================================
+/*     
    MOTORCYCLE INFORMATION
-===================================== */
+     */
 
 .motorcycle-info {
   padding: 28px 30px 25px;
@@ -197,9 +191,9 @@
   color: var(--color-text-secondary);
 }
 
-/* =====================================
+/*     
    DISCOVER LINK
-===================================== */
+     */
 
 .motorcycle-link {
   display: flex;
@@ -240,9 +234,9 @@
   color: white;
 }
 
-/* =====================================
+/*     
    BOTTOM CTA
-===================================== */
+     */
 
 .motorcycles-footer {
   margin-top: 45px;
@@ -276,9 +270,9 @@
   color: var(--color-primary);
 }
 
-/* =====================================
+/*     
    TABLET
-===================================== */
+     */
 
 @media (max-width: 900px) {
 
@@ -304,9 +298,9 @@
   }
 }
 
-/* =====================================
+/*     
    MOBILE
-===================================== */
+     */
 
 @media (max-width: 650px) {
 
