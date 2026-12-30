@@ -1,8 +1,8 @@
-
 import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowUpRight, X, ChevronLeft, ChevronRight } from "lucide-react";
 import "./Gallerie.css";
+import SEO from "../components/SEO/SEO";
 
 const photos = [
   {
@@ -61,21 +61,21 @@ export default function Galerie() {
   const closeLightbox = () => setActivePhoto(null);
 
   const showNext = () => {
-    setActivePhoto((current) =>
-      (current + 1) % photos.length
-    );
+    setActivePhoto((current) => (current + 1) % photos.length);
   };
 
   const showPrevious = () => {
-    setActivePhoto((current) =>
-      (current - 1 + photos.length) % photos.length
-    );
+    setActivePhoto((current) => (current - 1 + photos.length) % photos.length);
   };
 
   return (
     <section className="gallery-section" id="galerie">
+      <SEO
+        title="Galerie photos - L'univers KAS GOLD"
+        description="Découvrez la galerie KAS GOLD : des motos, des moments de passion et des expériences partagées par notre communauté."
+        path="/gallerie"
+      />
       <div className="gallery-container">
-
         {/* En-tête */}
         <motion.div
           className="gallery-header"
@@ -85,9 +85,7 @@ export default function Galerie() {
           transition={{ duration: 0.7 }}
         >
           <div className="gallery-heading">
-            <span className="gallery-eyebrow">
-              LA COMMUNAUTÉ KAS GOLD
-            </span>
+            <span className="gallery-eyebrow">LA COMMUNAUTÉ KAS GOLD</span>
 
             <h2>
               Nos motos,
@@ -97,9 +95,8 @@ export default function Galerie() {
           </div>
 
           <p className="gallery-description">
-            Découvrez KAS GOLD à travers les moments,
-            les rencontres et les expériences de ceux
-            qui partagent notre passion pour la moto.
+            Découvrez KAS GOLD à travers les moments, les rencontres et les
+            expériences de ceux qui partagent notre passion pour la moto.
           </p>
         </motion.div>
 
@@ -141,9 +138,7 @@ export default function Galerie() {
           transition={{ duration: 0.6 }}
         >
           <span>QUELQUES INSTANTS DE NOTRE UNIVERS</span>
-          <span className="gallery-count">
-            0{photos.length} PHOTOS
-          </span>
+          <span className="gallery-count">0{photos.length} PHOTOS</span>
         </motion.div>
       </div>
       {/* Visionneuse */}

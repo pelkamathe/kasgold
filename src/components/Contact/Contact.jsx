@@ -1,7 +1,7 @@
-
 import { useState } from "react";
 import { motion } from "motion/react";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { AnimatePresence } from "motion/react";
 import "./Contact.css";
 
 const initialForm = {
@@ -11,11 +11,12 @@ const initialForm = {
   message: "",
 };
 
+const WHATSAPP_NUMBER = "256774472857";
+
 export default function Contact() {
   const [form, setForm] = useState(initialForm);
-  const [status, setStatus] = useState("idle");
   const [feedback, setFeedback] = useState("");
-
+  const [showConfirmation, setShowConfirmation] = useState(false);
   const handleChange = (e) => {
     setForm({
       ...form,
@@ -23,41 +24,35 @@ export default function Contact() {
     });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
-    setStatus("loading");
-    setFeedback("");
+    setShowConfirmation(true);
+  };
 
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(form),
-      });
+  const confirmWhatsApp = () => {
+    const texte = `
+Bonjour KAS GOLD,
 
-      const result = await response.json();
+Je souhaite vous contacter.
 
-      if (!response.ok) {
-        throw new Error(result.message || "Une erreur est survenue.");
-      }
+Nom : ${form.nom}
+Email : ${form.email}
+Sujet : ${form.sujet}
 
-      setStatus("success");
-      setFeedback("Votre message a bien été envoyé. Merci de nous avoir contactés !");
-      setForm(initialForm);
-    } catch (error) {
-      setStatus("error");
-      setFeedback(
-        error.message || "Impossible d'envoyer votre message. Réessayez plus tard."
-      );
-    }
+Message :
+${form.message}
+  `.trim();
+
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+      texte,
+    )}`;
+
+    window.location.href = whatsappUrl;
   };
 
   return (
     <section className="contact-section" id="contact">
       <div className="contact-container">
-
         <motion.div
           className="contact-intro"
           initial={{ opacity: 0, y: 30 }}
@@ -73,9 +68,8 @@ export default function Contact() {
           </h2>
 
           <p className="contact-description">
-            Une question sur nos motos ou nos pièces de rechange ?
-            Envoyez-nous votre demande. Notre équipe sera ravie
-            de vous renseigner.
+            Une question sur nos motos ou nos pièces de rechange ? Envoyez-nous
+            votre demande. Notre équipe sera ravie de vous renseigner.
           </p>
 
           <div className="contact-details">
@@ -105,7 +99,7 @@ export default function Contact() {
               </span>
               <div>
                 <span className="contact-detail-label">LOCALISATION</span>
-                <p>Butembo, Rue President de la Republique</p>
+                <p>Butembo, Rue Président de la République</p>
               </div>
             </div>
           </div>
@@ -123,7 +117,7 @@ export default function Contact() {
             <p>Les champs sont obligatoires.</p>
           </div>
 
-          <form className="contact-form" onSubmit={handleSubmit} id="contact">
+          <form className="contact-form" onSubmit={handleSubmit}>
             <div className="contact-field">
               <label htmlFor="contact-nom">Votre nom</label>
               <input
@@ -166,7 +160,9 @@ export default function Contact() {
                 <option value="">Sélectionnez un sujet</option>
                 <option value="Achat d'une moto">Achat d'une moto</option>
                 <option value="Pièces de rechange">Pièces de rechange</option>
-                <option value="Demande d'information">Demande d'information</option>
+                <option value="Demande d'information">
+                  Demande d'information
+                </option>
                 <option value="Autre demande">Autre demande</option>
               </select>
             </div>
@@ -188,29 +184,77 @@ export default function Contact() {
               </span>
             </div>
 
-            <button
-              type="submit"
-              className="contact-submit"
-              disabled={status === "loading"}
-            >
-              {status === "loading"
-                ? "Envoi en cours..."
-                : "Envoyer le message"}
+            <button type="submit" className="contact-submit">
+              Envoyer sur WhatsApp
               <ArrowUpRight size={19} />
             </button>
 
             {feedback && (
-              <p
-                className={`contact-feedback ${status}`}
-                role="status"
-                aria-live="polite"
-              >
+              <p className="contact-feedback" role="status" aria-live="polite">
                 {feedback}
               </p>
             )}
           </form>
         </motion.div>
       </div>
+
+<AnimatePresence>
+  {showConfirmation && (
+    <motion.div
+      className="contact-modal-overlay"
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      onClick={() => setShowConfirmation(false)}
+    >
+      <motion.div
+        className="contact-confirmation-modal"
+        initial={{ opacity: 0, y: 25, scale: 0.96 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        exit={{ opacity: 0, y: 25, scale: 0.96 }}
+        transition={{ duration: 0.25 }}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="confirmation-icon">
+          <Mail size={25} />
+        </div>
+
+        <span className="confirmation-eyebrow">
+          AVANT DE CONTINUER
+        </span>
+
+        <h3>Votre message sera lu par notre équipe.</h3>
+
+        <p>
+          Le message que vous allez envoyer sera transmis à
+          l'équipe KAS GOLD et pourra être consulté par ses membres.
+          Assurez-vous d'avoir bien expliqué votre demande et
+          d'avoir indiqué toutes les informations nécessaires.
+        </p>
+
+        <div className="confirmation-actions">
+          <button
+            type="button"
+            className="confirmation-cancel"
+            onClick={() => setShowConfirmation(false)}
+          >
+            Non, modifier
+          </button>
+
+          <button
+            type="button"
+            className="confirmation-continue"
+            onClick={confirmWhatsApp}
+          >
+            Oui, continuer
+            <ArrowUpRight size={17} />
+          </button>
+        </div>
+      </motion.div>
+    </motion.div>
+  )}
+</AnimatePresence>
+
     </section>
   );
 }

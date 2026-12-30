@@ -1,8 +1,7 @@
-
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
-
+import SEO from "../components/SEO/SEO";
 import { motos } from "../data/moto";
 import MotorcycleCard from "../components/MotorcycleCard/MotorcycleCard";
 
@@ -12,11 +11,14 @@ import "./NosMotosPage.css";
 export default function NosMotosPage() {
   return (
     <main className="catalog-page">
-
+      <SEO
+        title="Nos motos - Découvrez notre gamme - KAS GOLD"
+        description="Explorez la gamme de motos proposée par KAS GOLD. Découvrez différents modèles, consultez leurs caractéristiques et contactez-nous pour plus d'informations."
+        path="/nos-motos"
+      />
       {/* PAGE INTRO */}
       <section className="catalog-hero">
         <div className="catalog-container">
-
           <motion.div
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
@@ -31,19 +33,15 @@ export default function NosMotosPage() {
               <span> motos.</span>
             </h1>
           </motion.div>
-
         </div>
       </section>
 
       {/* MOTORCYCLE GALLERY */}
       <section className="catalog-gallery">
         <div className="catalog-container">
-
           <div className="catalog-gallery-heading">
             <h2>Notre catalogue</h2>
-            <span>
-              {motos.length} modèles
-            </span>
+            <span>{motos.length} modèles</span>
           </div>
 
           <motion.div
@@ -81,10 +79,8 @@ export default function NosMotosPage() {
               </motion.div>
             ))}
           </motion.div>
-
         </div>
       </section>
-
     </main>
   );
 }
