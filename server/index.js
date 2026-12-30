@@ -113,6 +113,12 @@ ${cleanMessage}
     });
   }
 });
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    status: "ok",
+    message: "Backend KAS GOLD opérationnel"
+  });
+});
 
 const PORT = process.env.PORT || 4000;
 
